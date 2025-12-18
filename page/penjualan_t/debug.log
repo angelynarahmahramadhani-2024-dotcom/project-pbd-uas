@@ -1,0 +1,46 @@
+2025-11-23 18:25:43 - Data received: {"detail":[{"idbarang":2,"nama":"Kertas A4","harga":35000,"jumlah":1,"margin":0.105,"satuan":"Box"}]}
+Subtotal: 38675, PPN: 3867.5, Total: 42542.5, Margin ID: 1
+Insert penjualan berhasil, ID: 2
+Detail: Barang 2, Qty 1, Subtotal 38675
+2025-11-23 18:26:16 - Data received: {"detail":[{"idbarang":3,"nama":"Gula Pasir","harga":12000,"jumlah":1,"margin":0.105,"satuan":"Kg"}]}
+Subtotal: 13260, PPN: 1326, Total: 14586, Margin ID: 1
+Insert penjualan berhasil, ID: 3
+Detail: Barang 3, Qty 1, Subtotal 13260
+2025-11-23 18:37:05 - Data received: {"detail":[{"idbarang":1,"nama":"Pensil 2B","harga":2500,"jumlah":1,"margin":0.105,"satuan":"Unit"},{"idbarang":5,"nama":"Pulpen Hitam","harga":4000,"jumlah":1,"margin":0.105,"satuan":"Pack"}]}
+Subtotal: 7182.5, PPN: 718.25, Total: 7900.75, Margin ID: 1
+Insert penjualan berhasil, ID: 4
+Detail: Barang 1, Qty 1, Subtotal 2762.5
+Detail: Barang 5, Qty 1, Subtotal 4420
+2025-11-23 18:42:32 - Data received: {"detail":[{"idbarang":2,"nama":"Kertas A4","harga":35000,"jumlah":110,"margin":0.105,"satuan":"Box"}]}
+Subtotal: 4254250, PPN: 425425, Total: 4679675, Margin ID: 1
+Insert penjualan berhasil, ID: 5
+Detail: Barang 2, Qty 110, Subtotal 4254250
+2025-11-24 05:50:49 - Data received: {"detail":[{"idbarang":4,"nama":"Penghapus","harga":1500,"jumlah":1,"margin":0.105,"satuan":"Unit"},{"idbarang":3,"nama":"Gula Pasir","harga":12000,"jumlah":1,"margin":0.105,"satuan":"Kg"},{"idbarang":1,"nama":"Pensil 2B","harga":2500,"jumlah":1,"margin":0.105,"satuan":"Unit"}]}
+Subtotal: 17680, PPN: 1768, Total: 19448, Margin ID: 1
+Insert penjualan berhasil, ID: 6
+Detail: Barang 4, Qty 1, Subtotal 1657.5
+Detail: Barang 3, Qty 1, Subtotal 13260
+Detail: Barang 1, Qty 1, Subtotal 2762.5
+2025-11-24 05:52:27 - Data received: {"detail":[{"idbarang":2,"nama":"Kertas A4","harga":35000,"jumlah":1,"margin":0.105,"satuan":"Box"}]}
+Subtotal: 38675, PPN: 3867.5, Total: 42542.5, Margin ID: 1
+Insert penjualan berhasil, ID: 7
+Detail: Barang 2, Qty 1, Subtotal 38675
+2025-11-24 06:26:45 - Data received: {"detail":[{"idbarang":4,"nama":"Penghapus","harga":1500,"jumlah":1,"margin":0.105,"satuan":"Unit"},{"idbarang":2,"nama":"Kertas A4","harga":35000,"jumlah":10,"margin":0.105,"satuan":"Box"},{"idbarang":5,"nama":"Pulpen Hitam","harga":4000,"jumlah":15,"margin":0.105,"satuan":"Pack"}]}
+Subtotal: 454707.5, PPN: 45470.75, Total: 500178.25, Margin ID: 1
+Insert penjualan berhasil, ID: 8
+Detail: Barang 4, Qty 1, Subtotal 1657.5
+Detail: Barang 2, Qty 10, Subtotal 386750
+Detail: Barang 5, Qty 15, Subtotal 66300
+2025-11-24 06:55:43 - Data received: {"detail":[{"idbarang":4,"nama":"Penghapus","harga":1500,"jumlah":1,"margin":0.105,"satuan":"Unit"},{"idbarang":3,"nama":"Gula Pasir","harga":12000,"jumlah":7,"margin":0.105,"satuan":"Kg"},{"idbarang":5,"nama":"Pulpen Hitam","harga":4000,"jumlah":1,"margin":0.105,"satuan":"Pack"},{"idbarang":6,"nama":"Beras","harga":13000,"jumlah":1,"margin":0.105,"satuan":"Kg"},{"idbarang":2,"nama":"Kertas A4","harga":35000,"jumlah":1,"margin":0.105,"satuan":"Box"}]}
+Subtotal: 151937.5, PPN: 15193.75, Total: 167131.25, Margin ID: 1
+Insert penjualan berhasil, ID: 9
+Detail: Barang 4, Qty 1, Subtotal 1657.5
+Detail: Barang 3, Qty 7, Subtotal 92820
+Detail: Barang 5, Qty 1, Subtotal 4420
+Detail: Barang 6, Qty 1, Subtotal 14365
+Detail: Barang 2, Qty 1, Subtotal 38675
+2025-11-24 07:16:31 - Data received: {"detail":[{"idbarang":3,"nama":"Gula Pasir","harga":12000,"jumlah":1,"margin":0.105,"satuan":"Kg"},{"idbarang":4,"nama":"Penghapus","harga":1500,"jumlah":1,"margin":0.105,"satuan":"Unit"}]}
+Subtotal: 14917.5, PPN: 1491.75, Total: 16409.25, Margin ID: 1
+Insert penjualan berhasil, ID: 10
+Detail: Barang 3, Qty 1, Subtotal 13260
+Detail: Barang 4, Qty 1, Subtotal 1657.5
